@@ -1,0 +1,3 @@
+# Qoder local publication artifacts
+.*.qoder.site
+.qoder/
